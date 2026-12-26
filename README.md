@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="docs/images/seatsnap.svg" width="100%" alt="SeatSnap for Chrome. Nine friends sit in a block of seven and a pair in the row behind." />
+  <img src="docs/images/seatsnap2.svg" width="100%" alt="SeatSnap for Chrome. Nine friends sit in a block of seven and a pair in the row behind." />
 </p>
 
 <h1 align="center">SeatSnap</h1>
