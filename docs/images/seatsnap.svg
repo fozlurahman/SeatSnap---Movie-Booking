@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1200 344" width="1200" height="344" role="img" aria-labelledby="title desc">
+  <title id="title">SeatSnap · Group seating for Star Cineplex</title>
+  <desc id="desc">A seating plan with seven adjacent seats and a pair directly behind them, highlighted in mint.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".4"><stop stop-color="#111222"/><stop offset="1" stop-color="#251f46"/></linearGradient>
+    <linearGradient id="light" x2="0" y2="1"><stop stop-color="#b8a0ff" stop-opacity=".23"/><stop offset="1" stop-color="#b8a0ff" stop-opacity="0"/></linearGradient>
+    <g id="seat"><rect x="4" width="23" height="23" rx="6"/><path d="M2 13v9q0 6 6 6h15q6 0 6-6v-9" stroke="currentColor" fill="none" stroke-width="3.5" stroke-linecap="round"/></g>
+  </defs>
+  <rect width="1200" height="344" rx="26" fill="url(#bg)"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <path fill="#c6adff" d="M76 44Q79 60 95 63Q79 66 76 82Q73 66 57 63Q73 60 76 44"/>
+    <text x="108" y="70" fill="#c6adff" font-size="17" font-weight="700" letter-spacing="3">STAR CINEPLEX  /  CHROME</text>
+    <text x="54" y="173" fill="#f8f7ff" font-size="96" font-weight="700" letter-spacing="-5">SeatSnap</text>
+    <text x="60" y="227" fill="#e2ddfa" font-size="27">Mark your seats. Keep friends together.</text>
+    <text x="61" y="291" fill="#89efd0" font-size="17" font-weight="600" letter-spacing="2">CUSTOM TEMPLATES  ·  1–10 TICKETS</text>
+    <path d="M703 56Q874 25 1045 56L1110 120H670Z" fill="url(#light)"/>
+    <path d="M703 56Q874 25 1045 56" stroke="#d4bdff" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <text x="874" y="75" text-anchor="middle" font-size="13" letter-spacing="5" fill="#cdbfff">SCREEN</text>
+    <g transform="translate(649 101)" color="#736994">
+    <use xlink:href="#seat" x="0" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="39" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="93" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="132" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="171" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="210" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="249" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="288" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="327" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="381" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="420" y="0" fill="#484569"/>
+    <use xlink:href="#seat" x="0" y="42" fill="#484569"/>
+    <use xlink:href="#seat" x="39" y="42" fill="#484569"/>
+    <use xlink:href="#seat" x="93" y="42" fill="#89efd0" color="#5ebeaa"/>
+    <use xlink:href="#seat" x="132" y="42" fill="#89efd0" color="#5ebeaa"/>
+    <use xlink:href="#seat" x="171" y="42" fill="#89efd0" color="#5ebeaa"/>
+    <use xlink:href="#seat" x="210" y="42" fill="#89efd0" color="#5ebeaa"/>
+    <use xlink:href="#seat" x="249" y="42" fill="#89efd0" color="#5ebeaa"/>
+    <use xlink:href="#seat" x="288" y="42" fill="#89efd0" color="#5ebeaa"/>
+    <use xlink:href="#seat" x="327" y="42" fill="#89efd0" color="#5ebeaa"/>
+    <use xlink:href="#seat" x="381" y="42" fill="#484569"/>
+    <use xlink:href="#seat" x="420" y="42" fill="#484569"/>
+    <use xlink:href="#seat" x="0" y="84" fill="#484569"/>
+    <use xlink:href="#seat" x="39" y="84" fill="#484569"/>
+    <use xlink:href="#seat" x="93" y="84" fill="#484569"/>
+    <use xlink:href="#seat" x="132" y="84" fill="#484569"/>
+    <use xlink:href="#seat" x="171" y="84" fill="#484569"/>
+    <use xlink:href="#seat" x="210" y="84" fill="#89efd0" color="#5ebeaa"/>
+    <use xlink:href="#seat" x="249" y="84" fill="#89efd0" color="#5ebeaa"/>
+    <use xlink:href="#seat" x="288" y="84" fill="#484569"/>
+    <use xlink:href="#seat" x="327" y="84" fill="#484569"/>
+    <use xlink:href="#seat" x="381" y="84" fill="#484569"/>
+    <use xlink:href="#seat" x="420" y="84" fill="#484569"/>
+    <use xlink:href="#seat" x="0" y="126" fill="#484569"/>
+    <use xlink:href="#seat" x="39" y="126" fill="#484569"/>
+    <use xlink:href="#seat" x="93" y="126" fill="#484569"/>
+    <use xlink:href="#seat" x="132" y="126" fill="#484569"/>
+    <use xlink:href="#seat" x="171" y="126" fill="#484569"/>
+    <use xlink:href="#seat" x="210" y="126" fill="#484569"/>
+    <use xlink:href="#seat" x="249" y="126" fill="#484569"/>
+    <use xlink:href="#seat" x="288" y="126" fill="#484569"/>
+    <use xlink:href="#seat" x="327" y="126" fill="#484569"/>
+    <use xlink:href="#seat" x="381" y="126" fill="#484569"/>
+    <use xlink:href="#seat" x="420" y="126" fill="#484569"/>
+    </g>
+    <text x="874" y="298" text-anchor="middle" fill="#89efd0" font-size="17" letter-spacing="2" font-weight="600">9 FRIENDS  /  7 + 2</text>
+  </g>
+</svg>

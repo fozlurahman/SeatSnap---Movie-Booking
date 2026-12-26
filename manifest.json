@@ -1,0 +1,31 @@
+{
+  "manifest_version": 3,
+  "name": "SeatSnap",
+  "version": "1.8.2",
+  "permissions": ["storage","sidePanel"],
+  "minimum_chrome_version": "116",
+  "side_panel": {"default_path":"popup.html"},
+  "description": "Match a Star Cineplex show and choose seats on request. Manual checkout and payment.",
+  "host_permissions": [
+    "https://starcineplex.com/*",
+    "https://api.kichole.com/*"
+  ],
+  "action": {
+    "default_title": "SeatSnap"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://starcineplex.com/*"
+      ],
+      "js": [
+        "rank.js",
+        "booking.js"
+      ],
+      "run_at": "document_idle"
+    }
+  ]
+}

@@ -1,0 +1,26 @@
+*{box-sizing:border-box}body{width:366px;margin:0;background:#111222;color:#f9f8ff;padding:17px;font:13px system-ui}header,div{display:flex;align-items:center;justify-content:space-between;gap:8px}b{font-size:22px;letter-spacing:-1px}header span{font-size:10px;font-weight:700;letter-spacing:1.5px;color:#c4b1ff}aside{background:#242342;border-left:3px solid #beabff;padding:11px;margin:14px 0;border-radius:4px;line-height:1.45}fieldset{padding:0;border:none;display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:0 0 16px}.wide{grid-column:span 2}label{min-width:0;color:#d8d8eb;font-weight:500;font-size:12px}input{display:block;background:#1c1e34;color-scheme:dark;color:white;border:1px solid #414360;padding:8px;border-radius:7px;width:100%;margin-top:4px;font:14px system-ui}input:focus{outline:2px solid #b69afa}button{padding:12px 14px;border:0;border-radius:8px;background:#31344d;font:bold 14px system-ui;color:white;cursor:pointer}#start{flex:1;background:#c1aaff;color:#1b1334}#stop{color:#ffb8ba;background:#442538}#clear{width:100%;margin-top:10px;font-size:12px}button:disabled{opacity:.52;cursor:default}footer{font-size:11px;text-align:center;color:#b3b6d0;margin-top:12px}
+#payment{width:100%;margin-top:10px;background:#c1aaff;color:#1b1334}
+section{display:flex;align-items:center;justify-content:space-between;gap:6px;margin-bottom:8px;color:#c9bfec}#refresh{font-size:12px;padding:5px 9px}select{display:block;color-scheme:dark;background:#1c1e34;color:white;border:1px solid #56597a;border-radius:7px;font:14px system-ui;width:100%;padding:7px 4px;margin-top:4px}select:disabled{color:#a6a9be}select:focus-visible{outline:2px solid #b69afa}aside{margin:9px 0;padding:8px}fieldset{gap:8px;margin-bottom:11px}body{padding:14px;width:390px}footer{margin-top:8px}
+body{padding:10px 14px}header b{font-size:19px}aside{margin:6px 0;padding:6px 8px}section{margin-bottom:5px}fieldset{gap:6px 10px;margin-bottom:9px}input,select{margin-top:2px;padding:6px;font-size:13px}button{padding:10px 14px}footer{margin-top:5px}form>div{position:sticky;bottom:0;background:#111222;padding:3px 0}
+
+
+#custom[hidden]{display:none}#custom{background:#252342;padding:10px;border-radius:8px;margin:4px 0}#summary{overflow-wrap:anywhere;font-size:12px}#edit{white-space:nowrap;background:#48406a;font-size:12px}
+html{background:#111222}body{width:100%;max-width:510px;margin:auto;padding:18px 14px}fieldset{min-width:0;gap:12px 10px;grid-template-columns:repeat(2,minmax(0,1fr))}section{margin-bottom:15px}aside{margin:16px 0 12px;padding:11px}select,input{min-height:37px}#custom{padding:12px}form>div{gap:6px}form>div button{padding:11px 9px}footer{margin:12px 0}@media(max-width:300px){fieldset{display:flex;flex-direction:column}form>div{flex-wrap:wrap}#start{order:-1;flex-basis:100%}#custom{flex-wrap:wrap}}
+#custom{display:grid;grid-template-columns:minmax(0,1fr);gap:7px;min-width:0;border:1px solid #413b65}
+#custom label{font-weight:650;color:#e6ddff}#custom select{margin:0;background:#18192c}
+#custom button{flex:1;white-space:normal;font-size:12px;padding:9px 4px}
+#create{background:#383353;color:#dfd2ff}#summary{color:#c9c5e6;line-height:1.45}
+#backups{border-top:1px solid #48446a;padding-top:10px;margin-top:5px;font-size:12px}
+#backups p{margin:4px 0 8px;line-height:1.45}
+#backupList label{display:flex;gap:8px;align-items:center;padding:7px 0;cursor:pointer;overflow-wrap:anywhere}
+#backupList input{width:16px;min-height:16px;flex-shrink:0;margin:0;accent-color:#c1aaff}
+#backupList span{flex:1}#backupList b{font-size:12px;letter-spacing:0;color:#bbf4dc}
+#custom #deleteTemplate{flex:none;padding:5px 9px;background:#492739;color:#ffbfc7}
+:is(#deleteDialog,#splitDialog){width:min(330px,93%);border:1px solid #524b74;border-radius:14px;background:#22213a;color:#eeeaff;padding:18px}
+:is(#deleteDialog,#splitDialog)::backdrop{background:#070611a8}:is(#deleteDialog,#splitDialog) h3{margin:0;font-size:17px}
+#deleteTarget{font-weight:650;color:#d5c5ff;overflow-wrap:anywhere}
+:is(#deleteDialog,#splitDialog) p{line-height:1.45}:is(#deleteDialog,#splitDialog) button{font-size:12px}#confirmDelete{background:#a62d47;color:white}
+#hallFilter[hidden]{display:none}#hallFilter{font-size:12px;color:#ccbbff}
+#custom #allHalls{flex:none;padding:5px 8px}
+#custom #save{background:#3f3763;color:#eee9ff;border:1px solid #7767ac}
+#allowSplit{background:#c1aaff;color:#1b1334}#splitSeats{overflow-wrap:anywhere}

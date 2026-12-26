@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>SeatSnap</title>
+<link rel="stylesheet" href="popup.css"></head>
+<body><header><b>✦ SeatSnap</b><span>STAR CINEPLEX</span></header>
+<aside role="status" id="status">Ready when you are.</aside>
+<section><small id="schedule" aria-live="polite">Loading schedule…</small><button type="button" id="refresh">Refresh</button></section>
+<form id="prefs"><fieldset id="fields">
+<label class="wide">Cinema branch<select name="branch" required></select></label>
+<label class="wide">Running movie<select name="movie" required></select></label>
+<label>Date<select name="date" required></select></label>
+<label>Tickets<input name="count" type="number" min="1" max="10" value="2" required></label>
+<label class="wide">Showtime &amp; hall · Dhaka<select name="showId" required></select></label>
+<section class="wide" id="custom">
+<div><label for="template">Seat template</label><button type="button" id="deleteTemplate" disabled>Delete</button></div>
+<select id="template" disabled><option>Loading templates…</option></select>
+<div id="hallFilter" hidden><span id="hallLabel"></span><button type="button" id="allHalls">All halls</button></div>
+<small id="summary" role="status"></small>
+<div><button type="button" id="edit" disabled>Edit template</button><button type="button" id="create" disabled>+ New template</button></div>
+<button type="button" id="save" disabled>Save template</button>
+<article id="backups" hidden>
+<strong>Backup templates</strong>
+<p>Optional. Check in the order to try after your first choice. Seats from different templates stay separate.</p>
+<article id="backupList"></article>
+</article>
+</section>
+</fieldset>
+<div><button id="start">Start Booking</button><button id="stop" type="button">Stop</button></div>
+<button type="button" hidden id="payment">I reached the payment page</button><button hidden type="button" id="clear">I checked my booking · clear checkout lock</button>
+</form><footer>One attempt per click. Review checkout and pay manually.</footer>
+<dialog id="splitDialog" aria-labelledby="splitTitle">
+<h3 id="splitTitle">Allow separate seating?</h3>
+<p id="splitSeats"></p>
+<p id="splitAlone"></p>
+<div><button id="declineSplit" autofocus>Stop booking</button><button id="allowSplit">Allow this split once</button></div>
+</dialog>
+<dialog id="deleteDialog" aria-labelledby="deleteTitle">
+<h3 id="deleteTitle">Delete template?</h3>
+<p id="deleteTarget"></p>
+<p>This also removes it from this hall’s backup lists. Copies in other halls stay saved. This can’t be undone.</p>
+<div><button id="cancelDelete" autofocus>Cancel</button><button id="confirmDelete">Delete template</button></div>
+</dialog>
+<script src="schedule.js"></script><script src="rank.js"></script><script src="templates.js"></script><script src="popup.js"></script></body></html>

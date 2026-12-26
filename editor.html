@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Custom seats · SeatSnap</title><link rel="stylesheet" href="editor.css"></head>
+<body>
+<header><strong>✦ SeatSnap</strong><span>Custom seats</span><button id="close">Close editor</button></header>
+<main>
+<h1 id="title">Loading seat map…</h1><p id="detail"></p>
+<div id="notice" role="status">Checking the layout for this show.</div>
+<section hidden id="workspace">
+<aside>
+<label>Saved templates<select id="templates"></select></label>
+<label>Template name<input maxlength="40" id="name" value="My seats"></label>
+<h2>Mark seats</h2>
+<p>Click or drag to mark seats in green. Click a marked seat again to remove it.</p>
+<div id="tools">
+<button data-level="1" aria-pressed="true">Mark seats</button>
+<button data-level="0" aria-pressed="false">Erase</button>
+</div>
+<div class="actions"><button id="undo">Undo</button><button id="clear">Clear all</button></div>
+<h2 id="total"></h2><p id="hint"></p>
+<button id="save">Save template</button>
+<button id="copy" hidden>Save as new template</button>
+<p id="saved" role="status"></p>
+</aside>
+<article>
+<div class="legend"><span><i></i>Unmarked</span><span><i class="taken"></i>Unavailable at preview</span><span id="stamp"></span></div>
+<div class="scroll"><div id="chart">
+<div class="screen">SCREEN</div>
+<div id="grid" aria-label="Seating plan"></div>
+</div></div>
+<p>Striped seats can be marked for future shows. Only marked seats available at booking time can be selected. Saving a template does not hold seats.</p>
+</article>
+</section></main>
+<script src="templates.js"></script><script src="rank.js"></script><script src="editor.js"></script>
+</body></html>
