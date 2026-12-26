@@ -1,12 +1,12 @@
 <p align="center">
-  <img src="docs/images/seatsnap2.svg" width="100%" alt="SeatSnap for Chrome. Nine friends sit in a block of seven and a pair in the row behind." />
+  <img src="docs/images/seatsnap2.svg" width="100%" alt="SeatSnap for Browsers. Nine friends sit in a block of seven and a pair in the row behind." />
 </p>
 
 <h1 align="center">SeatSnap</h1>
 
 <p align="center">
   <strong>Choose where your group would sit. Save the plan for the next show.</strong><br />
-  A manually started Chrome extension for <a href="https://starcineplex.com/">Star Cineplex Bangladesh</a>.
+  A manually started browser extension for <a href="https://starcineplex.com/">Star Cineplex Bangladesh</a>.
 </p>
 
 <p align="center">
@@ -29,20 +29,20 @@ Imagine booking for nine friends. You would happily take seats in the middle of 
 
 ## Installation
 
-Use desktop Chrome 116 or newer and the English version of [Star Cineplex](https://starcineplex.com/). The extension runs directly from its source folder. No build tools, API keys or developer account are needed.
+Use a desktop browser or newer and the English version of [Star Cineplex](https://starcineplex.com/). The extension runs directly from its source folder. No build tools, API keys or developer account are needed.
 
 1. On GitHub, choose **Code → Download ZIP** and extract the archive to a permanent folder. You can also clone the repository.
-2. Open `chrome://extensions` in Chrome and enable **Developer mode**.
+2. Open `browser://extensions` in browser and enable **Developer mode**.
 3. Click **Load unpacked**. Select the folder containing [manifest.json](manifest.json), [popup.html](popup.html) and [worker.js](worker.js).
-4. Open Chrome’s **Extensions** menu, pin **SeatSnap** and click its icon. The side panel opens beside your current tab.
+4. Open browser’s **Extensions** menu, pin **SeatSnap** and click its icon. The side panel opens beside your current tab.
 5. Reload any Star Cineplex tabs that were already open. Open the panel and check that the branch and movie lists load.
 
 <details>
 <summary><strong>Upgrading from StarSeat or an earlier SeatSnap version</strong></summary>
 
-Finish any pending checkout first. Keep the same Chrome profile and the same unpacked extension folder, even if that folder still has the old name. Copy the new files into it, open `chrome://extensions` and click **Reload** on the existing extension. Refresh open cinema tabs and reopen the side panel.
+Finish any pending checkout first. Keep the same browser's profile and the same unpacked extension folder, even if that folder still has the old name. Copy the new files into it, open `browser://extensions` and click **Reload** on the existing extension. Refresh open cinema tabs and reopen the side panel.
 
-Chrome associates local data with the installed extension. Loading a second copy from a different path can give it separate storage. Removing the original installation can erase its templates. Older templates with multiple priority colors are read as a single set of marked seats.
+Browsers associates local data with the installed extension. Loading a second copy from a different path can give it separate storage. Removing the original installation can erase its templates. Older templates with multiple priority colors are read as a single set of marked seats.
 
 </details>
 
