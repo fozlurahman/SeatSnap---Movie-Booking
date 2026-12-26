@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <code>v1.8.2</code> &nbsp; <code>Chrome 116+</code> &nbsp; <code>Manifest V3</code> &nbsp; <code>1–10 tickets</code>
+  <code>v1.8.2</code> &nbsp; <code>All Browsers</code> &nbsp; <code>Manifest V3</code> &nbsp; <code>1–10 tickets</code>
 </p>
 
 <p align="center">
